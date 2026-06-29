@@ -1,0 +1,14 @@
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\bin\Debug\net10.0\Bank App.exe
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\bin\Debug\net10.0\Bank App.deps.json
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\bin\Debug\net10.0\Bank App.runtimeconfig.json
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\bin\Debug\net10.0\Bank App.dll
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\bin\Debug\net10.0\Bank App.pdb
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\obj\Debug\net10.0\Bank App.GeneratedMSBuildEditorConfig.editorconfig
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\obj\Debug\net10.0\Bank App.AssemblyInfoInputs.cache
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\obj\Debug\net10.0\Bank App.AssemblyInfo.cs
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\obj\Debug\net10.0\Bank App.csproj.CoreCompileInputs.cache
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\obj\Debug\net10.0\Bank App.dll
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\obj\Debug\net10.0\refint\Bank App.dll
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\obj\Debug\net10.0\Bank App.pdb
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\obj\Debug\net10.0\Bank App.genruntimeconfig.cache
+D:\About Code\Courses\Course Code\C# Code\Bank App\Bank App\obj\Debug\net10.0\ref\Bank App.dll
